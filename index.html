@@ -1,48 +1,68 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
     <title>Atividade form com Tailwind</title>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'fonte': ['Alfa Slab One', 'serif']
+
+                    }
+                }
+            }
+        }
+    </script>
 </head>
 
-<body class="bg-green-400 h-screen items-center ml-250 m-20">
-<main>
-    <section class="flex justify-center">
-    <div class="flex absolute top-20 right-20">
-        <h1 class="mr-30 mt-10 text-4xl">Planilha de Cadastro de Clientes e Fornecedores</h1>
-    <form action="" class="bg-teal-500 p-6 rounded-lg shadow max-w-md space-y-4">
-        <div class="text-black text-center">
-            <h2 class="p-2 font-bold text-2xl">Receba uma planilha por email!</h2>
-            <p class="italic">Preencha seus dados para receber o material</p>
-            <p class="m-2">-----------------✔-----------------</p>
-            </div>
-        <div>
-            <label for="nome" class="block text-sm font-medium mb-1">Nome</label>
-            <input type="text" id="nome" class="bg-white w-full border px-4 py-4 rounded">
-        </div> 
-        <div>
-            <label for="email" class="block text-sm font-medium mb-1">E-mail</label>
-            <input type="email" id="email" class="bg-white w-full border px-4 py-4 rounded">
-        </div> 
-        <div>
-            <label for="empresa" class="block text-sm font-medium mb-1">Voce possui uma empresa?</label>
-            <input type="empresa" id="empresa" class="bg-white w-full border px-4 py-4 rounded">
-        </div> 
-         <div>
-            <label for="empresa" class="block text-sm font-medium mb-1">Qual o nome da sua empresa?</label>
-            <input type="empresa" id="empresa" class="bg-white w-full border px-4 py-4 rounded">
-        </div> 
-        
-        <button type="button" class="bg-violet-800 text-white px-4 py-2 rounded font-bold ml-7">Enviar mensagem</button>
+<body class="flex bg-green-400 h-screen items-center ml-250 m-20">
+    <main>
+        <section class="flex justify-center">
+            <div class="flex absolute top-20 right-20">
+                <div class="">
+                    <h1 class="mr-30 mt-10 text-4xl font-[fonte] font-bold">Planilha de Cadastro de Clientes e Fornecedores</h1>
+                    <img src="https://i.ytimg.com/vi/0ubHdCfzy6A/maxresdefault.jpg" alt="mulher e gato" class="w-150 h-100 m-20 ml-20">
+                </div>
+                <form action="" class="bg-teal-500 p-6 rounded-lg shadow max-w-md space-y-4">
+                    <div class="text-black text-center">
+                        <h2 class="p-2 font-bold text-2xl">Receba uma planilha por email!</h2>
+                        <p class="italic">Preencha seus dados para receber o material</p>
+                        <p class="m-2">-----------------✔-----------------</p>
+                    </div>
+                    <div>
+                        <label for="nome" class="block text-sm font-medium mb-1">Nome</label>
+                        <input type="text" id="nome" class="bg-white w-full border px-4 py-4 rounded">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium mb-1">E-mail</label>
+                        <input type="email" id="email" class="bg-white w-full border px-4 py-4 rounded">
+                    </div>
+                    <div>
+                        <label for="empresa" class="block text-sm font-medium mb-1">Voce possui uma empresa?</label>
+                        <input type="empresa" id="empresa" class="bg-white w-full border px-4 py-4 rounded">
+                    </div>
+                    <div>
+                        <label for="empresa" class="block text-sm font-medium mb-1">Qual o nome da sua empresa?</label>
+                        <input type="empresa" id="empresa" class="bg-white w-full border px-4 py-4 rounded">
+                    </div>
 
-    </form>
-    </div>
-    </section>
-</main>
-    
-   
+                    <button type="button" class=" bg-orange-300 px-4 py-2 rounded font-bold text-center ml-27">Enviar
+                        respostas</button>
+
+                </form>
+            </div>
+        </section>
+    </main>
+
+
 </body>
 
 </html>
